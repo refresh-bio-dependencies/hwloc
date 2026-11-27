@@ -1,0 +1,46 @@
+# In-source autotools build (configure && make && make install)
+/build/
+Makefile
+.deps/
+.libs/
+*.o
+*.lo
+*.la
+/config.log
+/config.status
+/libtool
+/hwloc.pc
+/hwloc/static-components.h
+/include/hwloc/autogen/config.h
+/include/hwloc/autogen/stamp-h2
+/include/private/autogen/config.h
+/include/private/autogen/stamp-h1
+/doc/doxygen-config.cfg
+/contrib/completion/test-bash-completion.sh
+/contrib/systemd/hwloc-dump-hwdata.service
+
+# Generated test scripts and port sources linked by configure
+/tests/hwloc/wrapper.sh
+/tests/hwloc/**/test-*.sh
+/tests/hwloc/ports/*.c
+/utils/hwloc/test-*.sh
+/utils/hwloc/test-hwloc-dump-hwdata/test-hwloc-dump-hwdata.sh
+/utils/lstopo/test-*.sh
+
+# Built tools and man pages
+/utils/hwloc/hwloc-annotate
+/utils/hwloc/hwloc-bind
+/utils/hwloc/hwloc-calc
+/utils/hwloc/hwloc-compress-dir
+/utils/hwloc/hwloc-diff
+/utils/hwloc/hwloc-distrib
+/utils/hwloc/hwloc-dump-hwdata
+/utils/hwloc/hwloc-gather-cpuid
+/utils/hwloc/hwloc-gather-topology
+/utils/hwloc/hwloc-info
+/utils/hwloc/hwloc-patch
+/utils/hwloc/hwloc-ps
+/utils/hwloc/*.1
+/utils/hwloc/*.7
+/utils/lstopo/lstopo-no-graphics
+/utils/lstopo/*.1
